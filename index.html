@@ -13,6 +13,7 @@
     rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -36,6 +37,27 @@
         <h1>Trouvez votre prochain smartphone</h1>
         <p>Explorez notre sélection et trouvez le téléphone qui vous correspond.</p>
       </div>
+    </section>
+    <section class="Filtres">
+      <div>
+            <label for="recherche">Rechercher un produit</label>
+            <input type="text" name="recherche" id="recherche">
+        </div>
+          <div>
+            <label for="categorie">Filtrer par categorie</label>
+            <select name="categorie" id="categorie">
+                <option value="tous">Tous les telephones</option>
+                <option value="iphone">Iphone</option>
+                <option value="androit">Samsung Galaxy</option>
+                <option value="oppo">Oppo</option>
+                <option value="Realme">Realme</option>
+                 <option value="vivo">Vivo</option>
+            </select>
+        </div>
+        
+
+
+    </section>
     </section>
 
     <section class="catalog container" id="produits" aria-labelledby="catalog-title">
