@@ -19,24 +19,26 @@ fetch(`data/${folderName}/products.json`).then(res => res.json()).then(data => {
     })
     afficheLesProduits(produits)
   })
+
+
 // bouton favoris
-document.addEventListener("click", (event) => {
+// mdn et l'ia....
+document.addEventListener("click", (bouton) => {
  
-  let btnFavori = event.target.closest(".favorite-button")
+  let btnFavori = bouton.target.closest(".favorite-button")
 
 
   if (!btnFavori) return;
 
   
   let faRegular = btnFavori.querySelector(".fa-regular")
+ faRegular.classList.toggle("hidden")
+
   let faSolide = btnFavori.querySelector(".fa-solid")
+ faSolide.classList.toggle("hidden")
 
-  
-  faRegular.classList.toggle("hidden")
-  faSolide.classList.toggle("hidden")
-
-  let estFavori = !faRegular.classList.contains("hidden")
-  if (estFavori) {
+  let Favori = !faRegular.classList.contains("hidden")
+  if (Favori) {
     btnFavori.setAttribute("aria-label", btnFavori.getAttribute("aria-label").replace("Ajouter", "Retirer"))
   } else {
     btnFavori.setAttribute("aria-label", btnFavori.getAttribute("aria-label").replace("Retirer", "Ajouter"))
